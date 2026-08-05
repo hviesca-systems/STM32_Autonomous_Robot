@@ -76,5 +76,8 @@ Those claims require separate documentation, authoritative references, inspectio
 
 - Baseline folder created
 - Media requirements documented
-- Factory photographs not yet archived
+- Eight factory-baseline photographs archived
+- SmartCar Shield temporarily removed for Arduino Uno documentation
+- SmartCar Shield restored to its original position and orientation
+- Factory power-on, Wi-Fi phone control, and camera streaming reconfirmed after restoration
 - STM32 and XIAO integration not started
